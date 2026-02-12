@@ -1,0 +1,53 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 200" width="800" height="200">
+  <defs>
+    <linearGradient id="ember" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#FF6B1E" stop-opacity="0"/>
+      <stop offset="20%" stop-color="#FF6B1E" stop-opacity="0.6"/>
+      <stop offset="50%" stop-color="#FF6B1E" stop-opacity="1"/>
+      <stop offset="80%" stop-color="#FF6B1E" stop-opacity="0.6"/>
+      <stop offset="100%" stop-color="#FF6B1E" stop-opacity="0"/>
+    </linearGradient>
+    <filter id="glow">
+      <feGaussianBlur stdDeviation="2" result="blur"/>
+      <feMerge>
+        <feMergeNode in="blur"/>
+        <feMergeNode in="SourceGraphic"/>
+      </feMerge>
+    </filter>
+  </defs>
+
+  <!-- Background -->
+  <rect width="800" height="200" fill="#080805"/>
+
+  <!-- Forge line — a subtle heartbeat/pulse motif -->
+  <polyline
+    points="0,120 180,120 220,120 240,90 260,140 280,105 300,125 320,115 340,120 620,120 800,120"
+    fill="none"
+    stroke="url(#ember)"
+    stroke-width="1.5"
+    stroke-linecap="round"
+    stroke-linejoin="round"
+    filter="url(#glow)"
+    opacity="0.7"
+  />
+
+  <!-- Faint secondary line -->
+  <line x1="0" y1="120" x2="800" y2="120" stroke="#FF6B1E" stroke-width="0.3" opacity="0.15"/>
+
+  <!-- Main title -->
+  <text x="400" y="72" text-anchor="middle" font-family="'Segoe UI', system-ui, -apple-system, sans-serif" font-size="36" font-weight="600" fill="#E8E4D9" letter-spacing="2">
+    marquis.codes
+  </text>
+
+  <!-- Subtitle -->
+  <text x="400" y="160" text-anchor="middle" font-family="'SF Mono', 'Cascadia Code', 'Fira Code', monospace" font-size="13" fill="#8A8778" letter-spacing="3">
+    SOFTWARE ARCHITECT  //  THE FORGE
+  </text>
+
+  <!-- Corner accents -->
+  <line x1="30" y1="20" x2="70" y2="20" stroke="#FF6B1E" stroke-width="1" opacity="0.4"/>
+  <line x1="30" y1="20" x2="30" y2="45" stroke="#FF6B1E" stroke-width="1" opacity="0.4"/>
+
+  <line x1="730" y1="180" x2="770" y2="180" stroke="#FF6B1E" stroke-width="1" opacity="0.4"/>
+  <line x1="770" y1="155" x2="770" y2="180" stroke="#FF6B1E" stroke-width="1" opacity="0.4"/>
+</svg>
