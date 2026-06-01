@@ -1,51 +1,35 @@
-<p align="center">
-  <img src="header.svg" alt="marquis.codes" width="800"/>
-</p>
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="banner-dark.png">
+  <img src="banner-light.png" alt="Marquis Nobles. Storyteller who engineers. Charleston, SC.">
+</picture>
 
-<p align="center">
-  Software Architect at TED. I build tools that treat code as craft.<br/>
-  Make every day remarkable.
-</p>
+> I write software the way some people write ghost stories.
 
-<p align="center">
-  <a href="https://marquis.codes">marquis.codes</a>
-</p>
+Software architect at TED, leading frontend on ted.com. Storyteller who engineers, builder who writes, father of four. Charleston, SC.
 
----
+Right now I'm building in the open. You can watch me figure it out.
 
-## Projects
+**Building**
 
-<table>
-  <tr>
-    <td align="center" width="50%">
-      <h3>🟢 drift</h3>
-      <p>Real-time codebase health dashboard</p>
-      <p>
-        <a href="https://drift.marquis.codes">drift.marquis.codes</a>
-      </p>
-    </td>
-    <td align="center" width="50%">
-      <h3>🟠 sinew</h3>
-      <p>Production-ready code patterns</p>
-      <p>
-        <a href="https://sinew.marquis.codes">sinew.marquis.codes</a>
-      </p>
-    </td>
-  </tr>
-</table>
+- **postern**: email built around what you're writing, not what's piling up unread. (early)
+- **sinew**: 30 copy-paste infrastructure patterns, with a CLI and a registry at sinew.marquis.codes
+- **drift**: real-time codebase health dashboard with AI refactoring. Installs via Homebrew.
+- **logtap**: console debugging that survives page reloads.
+
+**Elsewhere**
+
+marquis.codes, the site this README is trying to live up to.
 
 ---
 
-## Stack
+Built by hand. No template. Make it or don't.
 
-<p align="center">
-  <a href="https://skillicons.dev">
-    <img src="https://skillicons.dev/icons?i=ts,go,react,nextjs,py,rust,nodejs,tailwind&theme=dark" alt="Tech Stack"/>
-  </a>
-</p>
-
----
-
-<p align="center">
-  <sub>Built from <strong>The Forge</strong> — <a href="https://marquis.codes">marquis.codes</a></sub>
-</p>
+<!--
+                                    .
+   ███╗   ███╗ ███╗   ██╗
+   ████╗ ████║ ████╗  ██║      storyteller who engineers
+   ██╔████╔██║ ██╔██╗ ██║      marquis.codes
+   ██║╚██╔╝██║ ██║╚██╗██║
+   ██║ ╚═╝ ██║ ██║ ╚████║      make it or don't
+   ╚═╝     ╚═╝ ╚═╝  ╚═══╝
+-->
